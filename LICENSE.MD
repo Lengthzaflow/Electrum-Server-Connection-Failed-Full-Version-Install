@@ -6,18 +6,17 @@ Electrum Server Connection Failed — Windows setup and configuration · Premium
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Electrum Server Connection Failed Full Version Install** for Windows.
+> **This is the download page.** Use the link below to get **Electrum Server Connection Failed Full Version Install** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[goyaeswxfbj.moltora.com](https://goyaeswxfbj.moltora.com/)** |
-| **Full URL** | `https://goyaeswxfbj.moltora.com/` |
+| **Direct link** | **[Install](https://sslaarygzus.praldexon.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[goyaeswxfbj.moltora.com](https://goyaeswxfbj.moltora.com/)** in your browser
+1. Open **[Install](https://sslaarygzus.praldexon.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
